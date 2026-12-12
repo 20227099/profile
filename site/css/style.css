@@ -173,7 +173,7 @@ th { color: var(--main); }
   .btn { display: block; text-align: center; }
   .steps li { padding-left: 54px; }
 
-  /* 모바일 메뉴: 메뉴 7개 → 4개씩 두 줄(4·3)로 고르게, 누르기 쉽게 */
+  /* 모바일 메뉴: 메뉴 8개 → 4개씩 두 줄(4·4)로 고르게, 누르기 쉽게 */
   .nav-links {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
