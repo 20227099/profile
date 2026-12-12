@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>별빛 안내서 | 밤하늘의 별 이야기</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 공통 메뉴: 새 페이지를 만들면 모든 페이지의 메뉴에 링크를 추가한다 -->
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="index.html">★ 별빛 안내서</a>
+      <ul class="nav-links">
+        <li><a href="index.html" aria-current="page">홈</a></li>
+        <li><a href="pages/stars.html">별의 종류</a></li>
+        <li><a href="pages/constellations.html">별자리</a></li>
+        <li><a href="pages/life.html">별의 일생</a></li>
+        <li><a href="pages/observe.html">별 보기 가이드</a></li>
+        <li><a href="pages/planets.html">행성</a></li>
+        <li><a href="pages/objects.html">천체</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="hero-tag">오늘 밤, 고개를 들어 보세요</p>
+      <h1>밤하늘에 빛나는<br>별 이야기</h1>
+      <p class="hero-desc">우리가 보는 별빛은 수 년에서 수천 년 전에 별을 떠나 지금 막 도착한 빛입니다.
+        별은 무엇이고, 어떤 별들이 있으며, 어떻게 태어나고 사라지는지 알아봅시다.</p>
+      <a class="btn" href="#famous">유명한 별 보기</a>
+    </section>
+
+    <section class="section">
+      <h2>별이란?</h2>
+      <p>별(항성)은 스스로 빛을 내는 거대한 가스 덩어리입니다.
+        중심부에서 수소가 헬륨으로 바뀌는 핵융합이 일어나며, 이때 나오는 에너지로 빛과 열을 냅니다.</p>
+      <p>우리에게 가장 가까운 별은 바로 <strong>태양</strong>입니다.
+        태양 다음으로 가까운 별인 프록시마 센타우리까지는 빛의 속도로도 약 4.2년이 걸립니다.</p>
+    </section>
+
+    <section id="famous" class="section">
+      <h2>유명한 별</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>시리우스</h3>
+          <p class="meta">큰개자리 · 약 8.6광년</p>
+          <p>밤하늘에서 가장 밝게 보이는 별입니다. 겨울철 남쪽 하늘에서 쉽게 찾을 수 있어요.</p>
+        </article>
+        <article class="card">
+          <h3>북극성 (폴라리스)</h3>
+          <p class="meta">작은곰자리 · 약 430광년</p>
+          <p>거의 정확히 북쪽 하늘에 있어 예부터 길잡이 별로 쓰였습니다. 생각보다 아주 밝지는 않아요.</p>
+        </article>
+        <article class="card">
+          <h3>베텔게우스</h3>
+          <p class="meta">오리온자리 · 약 500~700광년</p>
+          <p>붉게 빛나는 적색 초거성입니다. 언젠가 초신성으로 폭발할 것으로 예상되는 별이에요.</p>
+        </article>
+        <article class="card">
+          <h3>베가 (직녀성)</h3>
+          <p class="meta">거문고자리 · 약 25광년</p>
+          <p>여름밤 머리 위에서 빛나는 흰 별로, 견우와 직녀 이야기의 '직녀'입니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>별의 색과 온도</h2>
+      <p>별의 색은 표면 온도를 알려 줍니다. 파란 별일수록 뜨겁고, 붉은 별일수록 차갑습니다.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>분광형</th><th>색</th><th>표면 온도 (대략)</th><th>예</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>O · B</td><td>청색 · 청백색</td><td>10,000 ~ 30,000℃ 이상</td><td>리겔</td></tr>
+            <tr><td>A</td><td>백색</td><td>7,500 ~ 10,000℃</td><td>시리우스, 베가</td></tr>
+            <tr><td>F · G</td><td>황백색 · 황색</td><td>5,000 ~ 7,500℃</td><td>태양 (G형)</td></tr>
+            <tr><td>K</td><td>주황색</td><td>3,500 ~ 5,000℃</td><td>아크투루스</td></tr>
+            <tr><td>M</td><td>적색</td><td>3,500℃ 이하</td><td>베텔게우스</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- 공통 footer -->
+  <footer class="site-footer">
+    <p>© 2026 별빛 안내서 · 밤하늘을 좋아하는 모든 사람을 위해</p>
+  </footer>
+</body>
+</html>
